@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+    font-family: 'Outfit';
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---------- Rich Text Styling ---------- */
+
+.rich-text {
+  font-size: 15px;
+  color: #7A7B7D;
+  line-height: 1.8;
+}
+
+.rich-text p {
+  margin: 12px 0;
+}
+
+.rich-text h1 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #252525;
+  margin: 30px 0 18px;
+}
+
+.rich-text h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #252525;
+  margin: 26px 0 16px;
+}
+
+.rich-text h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin: 22px 0 14px;
+}
+
+.rich-text h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
+  margin: 18px 0 12px;
+}
+
+.rich-text h5 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+  margin: 16px 0 10px;
+}
+
+.rich-text h6 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #666;
+  margin: 14px 0 8px;
+}
+
+.rich-text strong {
+  font-weight: 700;
+  color: #252525;
+}
+
+.rich-text ul,
+.rich-text ol {
+  margin: 15px 0;
+  padding-left: 24px;
+}
+
+.rich-text ul {
+  list-style-type: disc;
+}
+
+.rich-text ol {
+  list-style-type: decimal;
+}
+
+.rich-text li {
+  margin: 8px 0;
+}
+
+.rich-text a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.rich-text a:hover {
+  text-decoration: underline;
+}
+
+.rich-text img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.rich-text blockquote {
+  border-left: 4px solid #0EA5E9;
+  padding-left: 16px;
+  margin: 20px 0;
+  color: #555;
+  font-style: italic;
+}
+
+.rich-text code {
+  background: #f3f4f6;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.rich-text pre {
+  background: #111827;
+  color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 20px 0;
+}
